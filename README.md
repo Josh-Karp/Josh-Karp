@@ -11,7 +11,7 @@ I have over 7 years of professional experience bringing beautiful, intuitive des
 <!--START_SECTION:waka-->
 
 ```txt
-From: 31 August 2021 - To: 21 December 2026
+From: 31 August 2021 - To: 22 December 2026
 
 Total Time: 5,754 hrs 30 mins
 
